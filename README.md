@@ -1,6 +1,7 @@
 # Dimensionnement d'un micro-réseau
 
 Application C++ de gestion des producteurs et consommateurs d'un micro-réseau, accompagnée d'une interface graphique Python.
+Le sujet associé au développement de cette application est disponible via ce fichier [README_sujet](./README_sujet.md).
 
 ## Prérequis
 
@@ -24,7 +25,11 @@ L'interface écoute sur `127.0.0.1:12345`. Sans elle, l'application console peut
 
 ## Configurer, compiler et lancer
 
-Dans PowerShell, à la racine du projet, les commandes suivantes utilisent CMake installé dans `C:\msys64\mingw64\bin` :
+Deux possibilités :
+* utiliser le projet *CodeBlock* en ouvrant sous CodeBlock le fichier `projet_poo_eco_quartier.cbp`,
+* utiliser une console comme *PowerShell* avec des commandes utilisant CMake.
+
+Pour PowerShell, à la racine du projet, les commandes suivantes utilisent CMake supposé être installé dans `C:\msys64\mingw64\bin` :
 
 ```powershell
 C:\msys64\mingw64\bin\cmake.exe -S . -B build
