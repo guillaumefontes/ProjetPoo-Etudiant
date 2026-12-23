@@ -1,0 +1,7 @@
+/build/
+/bin/
+/obj/
+/.vscode/
+/.clang-format
+
+projet_poo_eco_quartier.layout
